@@ -35,8 +35,8 @@ class TestProducts:
 
 
     def test_product_buy_more_than_available(self, product):
-        # TODO напишите проверки на метод buy,
-        #  которые ожидают ошибку ValueError при попытке купить больше, чем есть в наличии
+        #TODO напишите проверки на метод buy,
+        # которые ожидают ошибку ValueError при попытке купить больше, чем есть в наличии
         with pytest.raises(ValueError, match="^К сожалению такого количества товара нет на складе$"):
             product.buy(1001)
 

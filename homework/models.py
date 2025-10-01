@@ -103,7 +103,7 @@ class Cart:
         """
         for product, think in self.products.items():
             if product.quantity < think:
-                raise ValueError('сс')
+                raise ValueError('Заданного количества товара нет на складе')
             else:
                 product.buy(think)
 
